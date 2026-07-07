@@ -10,7 +10,7 @@ export default async function LadiesTablePage() {
     const teams = await Team.find({ active: true, competition: "Ladies" }).lean();
     const results = await Result.find({ competition: "Ladies" }).lean();
     const standings = calculateStandings(teams as never[], results as never[]);
-
+    console.log(teams)
     return (
         <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
             <div className="mb-8">
