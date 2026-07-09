@@ -131,7 +131,7 @@ export function SiteHeader() {
                     </motion.div>
                 )}
             </AnimatePresence>
-
+            {/*  */}
             <header className="sticky top-0 z-20 border-b border-indigo-900/10 bg-gradient-to-r from-white via-indigo-50 to-indigo-50/70 backdrop-blur dark:border-indigo-800/20 dark:from-[#0a0a1f] dark:via-indigo-950/50 dark:to-[#0a0a1f]">
                 <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
                     <Link href="/" className="flex items-center gap-3 text-lg font-semibold">
